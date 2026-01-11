@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Super Calculator (সুপার ক্যালকুলেটর)",
+  "description": "A comprehensive calculator suite featuring standard arithmetic, percentage/discount tools, land measurement (Vumi Jarip) using Heron's formula, and a persistent notepad. Designed with a green and white theme and full Bengali support.",
+  "requestFramePermissions": []
+}
